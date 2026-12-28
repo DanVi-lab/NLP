@@ -1,0 +1,31 @@
+{
+  "path": "/tmp/vigoemotions_test/seed_42_20261220_092344_958440/restored/e3_positive_residual/best_model.pt",
+  "sha256": "905859ce944a95b5a94e701bac83cfa1bc7e87b2efc4ee989ec6848f65fa429e",
+  "threshold": 0.5,
+  "selected_on": "validation",
+  "test_data_sha256": "80ca0b4cce876e1e2ddc9a30c4f3b6166f0cc1dbea9f015aa2afcd6a1c4789b1",
+  "model_type": "correlation_semantic",
+  "embedding_artifact_sha256": "5e33f917a1f131e8c1b7de24e3d18b32705c91cafa4ac77faedfe8e9c258fbb8",
+  "embeddings_sha256": "a90b7fdee6a99abf20c30d53a814a89c6925c10a47d1d0913f551ea0601e28de",
+  "correlation_artifact_sha256": "d53fe0927942218bcb9c5a3f1fb8ae2d97d748f0e90a54e9d6feb0593cc04c31",
+  "normalized_sha256": "11c0dbc78f2b2119e1f7ac2536e5d7f9a4d3a65e005e968da0b7ef0bf36fef41",
+  "correlation_alpha": 0.1,
+  "graph": {
+    "correlation_head": "embedding_residual",
+    "correlation_graph": "positive",
+    "correlation_graph_version": "pearson_graph_v2",
+    "correlation_top_k": null,
+    "correlation_graph_seed": 42,
+    "correlation_gate_init": 0.1,
+    "graph_sha256": "b202447c1cf540bb5503a5a4cd91ed0372d6e203c317cd96768830e1aee2f85f",
+    "shape": [
+      28,
+      28
+    ],
+    "orientation": "row_receiver_column_sender",
+    "directed_edges": 156,
+    "zero_row_ids": [
+      27
+    ]
+  }
+}

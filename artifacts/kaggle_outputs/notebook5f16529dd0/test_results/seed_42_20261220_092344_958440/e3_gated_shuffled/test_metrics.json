@@ -1,0 +1,14 @@
+{
+  "split": "test",
+  "best_epoch": 10,
+  "threshold": 0.5,
+  "loss": 0.9074075284210882,
+  "macro_f1": 0.6026552077560394,
+  "micro_f1": 0.6193078324225865,
+  "macro_precision": 0.5526318554903068,
+  "macro_recall": 0.6673797979419718,
+  "subset_accuracy": 0.2389937106918239,
+  "hamming_loss": 0.05777869928813325,
+  "weighted_f1": 0.6201697593244083,
+  "average_label_accuracy": 0.9422213007118667
+}

@@ -1,0 +1,21 @@
+.venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.DS_Store
+
+# Checkpoint khoảng 390 MB mỗi file, vượt giới hạn 100 MB của GitHub. Xem README, mục "Tải checkpoint".
+best_model.pt
+
+# Bộ dữ liệu ViGoEmotions không được phân phối lại. Xem README, mục "Tạo dữ liệu".
+/data/*.jsonl
+/data/*.csv
+!/data/label_descriptions.csv
+/data/processed_paper_s1/
+/docs/paper_s1/label_dict.json
+/docs/paper_s1/patterns.json
+/docs/paper_s1/teencode4.txt
+
+# Lượt train mới
+/artifacts/experiments/local_run/
+/nlp_analysis/ket_qua_moi/

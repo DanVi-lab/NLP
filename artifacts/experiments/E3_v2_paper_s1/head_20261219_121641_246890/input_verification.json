@@ -1,0 +1,108 @@
+{
+  "gpu": "Tesla T4",
+  "torch": "2.6.0+cu124",
+  "manifest": {
+    "scenario": 1,
+    "reference_revision": "09b082d829920d08ab3c24535fbc730a5f377a14",
+    "raw_source": "hf://datasets/uitnlp/vigoemotions@30f14fcef576a641929a3ec0cbc8194caa4f8d3d",
+    "huggingface": {
+      "dataset_id": "uitnlp/vigoemotions",
+      "revision": "30f14fcef576a641929a3ec0cbc8194caa4f8d3d",
+      "split_files": {
+        "train": "train.csv",
+        "validation": "val.csv",
+        "test": "test.csv"
+      }
+    },
+    "raw_csv_sha256": {
+      "train.csv": "9abcb2b7d9fadd9da043a3af43e8ee569f7099d87d20daf39a69e7e1a76c5624",
+      "val.csv": "d3a473a65bf10d3d07423306a4324e94c9979d42d58f6a05cceb4cc1cc4fcab0",
+      "test.csv": "620814a67ad5297cdcdac6369dbb223b4e95030b7b525d4466302f0288418e33"
+    },
+    "rules": {
+      "repository": "https://github.com/ricardo-tran/ViGoEmotions",
+      "revision": "09b082d829920d08ab3c24535fbc730a5f377a14",
+      "paper": "https://aclanthology.org/2026.eacl-long.129.pdf",
+      "notebook_path": "model/ViSoBERT.ipynb",
+      "notebook_sha256": "111222a9164928ae5590c7bfe2eb259b36cff9e1634a8ce88bd1c3fc6c3c828e",
+      "files": {
+        "patterns.json": {
+          "path": "model/docs/patterns.json",
+          "sha256": "96927d513d77aefa9e926f83719bb04202d0d424171ca87fa1e7d16b7a2f8af2",
+          "url": "https://raw.githubusercontent.com/ricardo-tran/ViGoEmotions/09b082d829920d08ab3c24535fbc730a5f377a14/model/docs/patterns.json"
+        },
+        "teencode4.txt": {
+          "path": "model/docs/teencode4.txt",
+          "sha256": "d03986db43059b4daca5e35e7c12d0de20ffbefc2f8402a993782d2e210da610",
+          "url": "https://raw.githubusercontent.com/ricardo-tran/ViGoEmotions/09b082d829920d08ab3c24535fbc730a5f377a14/model/docs/teencode4.txt"
+        },
+        "label_dict.json": {
+          "path": "model/docs/label_dict.json",
+          "sha256": "5015c6952d46df7fb1fafebedb9313bfff517e777fe3a80f2324a0f4bf0a371e",
+          "url": "https://raw.githubusercontent.com/ricardo-tran/ViGoEmotions/09b082d829920d08ab3c24535fbc730a5f377a14/model/docs/label_dict.json"
+        }
+      },
+      "corpus": {
+        "train.csv": {
+          "path": "corpus/train.csv",
+          "sha256": "9abcb2b7d9fadd9da043a3af43e8ee569f7099d87d20daf39a69e7e1a76c5624"
+        },
+        "val.csv": {
+          "path": "corpus/val.csv",
+          "sha256": "d3a473a65bf10d3d07423306a4324e94c9979d42d58f6a05cceb4cc1cc4fcab0"
+        },
+        "test.csv": {
+          "path": "corpus/test.csv",
+          "sha256": "620814a67ad5297cdcdac6369dbb223b4e95030b7b525d4466302f0288418e33"
+        }
+      }
+    },
+    "normalization": "author_cell_15",
+    "segmentation": "pyvi.ViTokenizer.tokenize",
+    "emoji_version": "2.14.1",
+    "pyvi_version": "0.1.1",
+    "preparation_environment": {
+      "python": "3.13.18 (main, Oct 26 2026, 15:28:15) [GCC 13.3.0]",
+      "emoji": "2.14.1",
+      "pyvi": "0.1.1",
+      "python-crfsuite": "0.9.11",
+      "sklearn-crfsuite": "0.5.0",
+      "scikit-learn": "1.6.1",
+      "numpy": "2.1.3",
+      "huggingface-hub": "1.33.0"
+    },
+    "preparation_notebook": "02_preprocessing_paper_s1.ipynb",
+    "deduplication": false,
+    "splits": {
+      "train": {
+        "rows": 16531,
+        "unique_raw_texts": 16531,
+        "unique_normalized_texts": 16478,
+        "repeated_label_rows": 0,
+        "removed_rows": 0
+      },
+      "validation": {
+        "rows": 2066,
+        "unique_raw_texts": 2066,
+        "unique_normalized_texts": 2065,
+        "repeated_label_rows": 0,
+        "removed_rows": 0
+      },
+      "test": {
+        "rows": 2067,
+        "unique_raw_texts": 2067,
+        "unique_normalized_texts": 2064,
+        "repeated_label_rows": 1,
+        "removed_rows": 0
+      }
+    },
+    "files_sha256": {
+      "train.jsonl": "625ba0df4e5813403053466411104fcee16a4d201cde3790c479aba6909286d4",
+      "validation.jsonl": "caa907305e663626aa4aaac6b4204af46a52ae910cf7543b9add51db44d507bd",
+      "test.jsonl": "80ca0b4cce876e1e2ddc9a30c4f3b6166f0cc1dbea9f015aa2afcd6a1c4789b1",
+      "label_mapping.json": "37e5583576b4d9c601d3e1099b7eab3b343597e0a4f95b9913e14c5abe053793"
+    }
+  },
+  "embeddings_sha256": "5e33f917a1f131e8c1b7de24e3d18b32705c91cafa4ac77faedfe8e9c258fbb8",
+  "correlation_sha256": "bd4a53a64909c06facce47f38cd20856981fe1c56d4c1b31192c371f4469ec83"
+}

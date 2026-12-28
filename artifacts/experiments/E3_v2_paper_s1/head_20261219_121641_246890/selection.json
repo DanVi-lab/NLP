@@ -1,0 +1,35 @@
+{
+  "variant": "gated",
+  "selected_on": "validation",
+  "criterion": "mean_macro_f1_across_seeds",
+  "tie_break": "declared_variant_order",
+  "seeds": [
+    42
+  ],
+  "full_comparison_completed": true,
+  "runs": [
+    {
+      "alpha": 1.0,
+      "seed": 42,
+      "best_epoch": 10,
+      "validation_macro_f1": 0.6181163676577359,
+      "validation_micro_f1": 0.6272528986339111,
+      "validation_loss": 0.9508518599495052,
+      "threshold": 0.5,
+      "validation_weighted_f1": 0.6285161133779467,
+      "validation_macro_precision": 0.5773082031857716,
+      "validation_macro_recall": 0.670390191990372,
+      "validation_subset_accuracy": 0.2579864472410455,
+      "validation_hamming_loss": 0.05612985755773752,
+      "checkpoint_sha256": "e493c21862ed5ef7963f063f6a969d4fb5f7cb1ba8592564eea7efe0b8b36be4",
+      "correlation_head": "gated_logits",
+      "correlation_graph": "positive",
+      "variant": "gated",
+      "selection_eligible": true,
+      "baseline_reused": false,
+      "baseline_source": null,
+      "run_dir": "runs/gated_seed_42"
+    }
+  ],
+  "repository_commit": "dcda9623b7d8ff0a099136c9b134005ecb0c23b4"
+}

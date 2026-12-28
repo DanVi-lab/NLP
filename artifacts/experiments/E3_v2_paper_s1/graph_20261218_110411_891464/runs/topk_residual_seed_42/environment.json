@@ -1,0 +1,13 @@
+{
+  "python": "3.11.18",
+  "platform": "Linux-6.18.55+-x86_64-with-glibc2.39",
+  "torch": "2.6.0+cu124",
+  "cuda_runtime": "12.4",
+  "reproducibility": {
+    "deterministic_algorithms": true,
+    "deterministic_warn_only": false,
+    "cudnn_deterministic": true,
+    "cudnn_benchmark": false,
+    "cublas_workspace_config": ":4096:8"
+  }
+}

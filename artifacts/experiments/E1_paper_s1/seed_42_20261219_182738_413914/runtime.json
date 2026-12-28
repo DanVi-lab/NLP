@@ -1,0 +1,7 @@
+{
+  "seconds": 6488.276035729999,
+  "device": "cuda",
+  "torch": "2.6.0+cu124",
+  "cuda_available": true,
+  "gpu": "Tesla T4"
+}

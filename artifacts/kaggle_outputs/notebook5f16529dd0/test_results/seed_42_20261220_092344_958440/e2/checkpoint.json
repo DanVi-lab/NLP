@@ -1,0 +1,10 @@
+{
+  "path": "/kaggle/input/datasets/hgnyune/vigoemotions-test-checkpoints/vigoemotions-test-checkpoints/E2/seed_42_20261218_105724_787091/best_model.pt",
+  "sha256": "21c316da31e186e93ca1f1be81bdab174c45919d2dd4f34732dfe3cb09c8cc1e",
+  "threshold": 0.5,
+  "selected_on": "validation",
+  "test_data_sha256": "80ca0b4cce876e1e2ddc9a30c4f3b6166f0cc1dbea9f015aa2afcd6a1c4789b1",
+  "model_type": "label_semantic",
+  "embedding_artifact_sha256": "5e33f917a1f131e8c1b7de24e3d18b32705c91cafa4ac77faedfe8e9c258fbb8",
+  "embeddings_sha256": "a90b7fdee6a99abf20c30d53a814a89c6925c10a47d1d0913f551ea0601e28de"
+}

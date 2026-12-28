@@ -1,0 +1,5 @@
+{
+  "threshold": 0.5,
+  "strategy": "fixed_author_protocol",
+  "tuned": false
+}

@@ -1,0 +1,141 @@
+{
+  "artifact_sha256": "5e33f917a1f131e8c1b7de24e3d18b32705c91cafa4ac77faedfe8e9c258fbb8",
+  "metadata": {
+    "format_version": 1,
+    "experiment": "E2_paper_s1",
+    "descriptions_version": "descriptions_v1",
+    "config_sha256": "2822234b4d9c687f6711e229029e0e6d3aaebf53352e503111f05191774e19f8",
+    "mapping_sha256": "37e5583576b4d9c601d3e1099b7eab3b343597e0a4f95b9913e14c5abe053793",
+    "descriptions_sha256": "464110ecc5880dd17ff9858e5b0148e2e3604a686832260ef2578bb6ae1e8757",
+    "sources_sha256": "72bd0cc22acbc9d71b12116e11e10507790bba47ba092115ec5e5ffad954202d",
+    "backbone": "uitnlp/visobert",
+    "model_revision": "196a62afad9cbe4f52a54aabad828b13f0eec59a",
+    "resolved_revision": "196a62afad9cbe4f52a54aabad828b13f0eec59a",
+    "tokenizer_revision": "196a62afad9cbe4f52a54aabad828b13f0eec59a",
+    "tokenizer_class": "XLMRobertaTokenizer",
+    "tokenizer_use_fast": false,
+    "pooling": "pooler_output",
+    "seed": 42,
+    "batch_size": 4,
+    "max_length": 200,
+    "padding": "max_length",
+    "truncation": true,
+    "token_lengths": [
+      30,
+      34,
+      29,
+      37,
+      27,
+      36,
+      34,
+      40,
+      33,
+      28,
+      33,
+      37,
+      29,
+      34,
+      33,
+      35,
+      34,
+      39,
+      40,
+      31,
+      31,
+      27,
+      30,
+      36,
+      35,
+      37,
+      39,
+      34
+    ],
+    "truncated_label_ids": [],
+    "normalization": "author_cell_15",
+    "segmentation": "pyvi.ViTokenizer.tokenize",
+    "assets_sha256": {
+      "patterns.json": "96927d513d77aefa9e926f83719bb04202d0d424171ca87fa1e7d16b7a2f8af2",
+      "teencode4.txt": "d03986db43059b4daca5e35e7c12d0de20ffbefc2f8402a993782d2e210da610",
+      "label_dict.json": "5015c6952d46df7fb1fafebedb9313bfff517e777fe3a80f2324a0f4bf0a371e",
+      "sources.json": "4c826055836ea0ff635aa3adce59f5e6e58d3028a7c83140c7ace15f06254cc7"
+    },
+    "num_labels": 28,
+    "hidden_size": 768,
+    "dtype": "float32",
+    "device": "cpu",
+    "frozen": true,
+    "embeddings_sha256": "a90b7fdee6a99abf20c30d53a814a89c6925c10a47d1d0913f551ea0601e28de",
+    "descriptions_vi_sha256": "7c8c7d5d7e6f7fef5b4b11ff3cb9f4565bd17d128ac450154ed8c8f8f54a9c35",
+    "normalized_texts_sha256": "26a2090cbb4df0ab268360a684762017b00bd25180fa9017c26bf113b92be50a",
+    "model_texts_sha256": "c660a7b05ab421c702164692804d297a5c836c65e2b242676d3f9a0d897a9fe6",
+    "loading_info": {
+      "missing_keys": [
+        "pooler.dense.bias",
+        "pooler.dense.weight"
+      ],
+      "unexpected_keys": [
+        "lm_head.bias",
+        "lm_head.dense.bias",
+        "lm_head.dense.weight",
+        "lm_head.layer_norm.bias",
+        "lm_head.layer_norm.weight"
+      ],
+      "mismatched_keys": [],
+      "error_msgs": []
+    },
+    "created_at_utc": "2026-12-12T06:35:56.252710+00:00",
+    "runtime_seconds": 14.20295182099926,
+    "torch_num_threads": 4,
+    "python": "3.11.17",
+    "platform": "Linux-7.0.0-48-generic-x86_64-with-glibc2.43",
+    "code_sha256": {
+      "src/vigoemotions_classifications/paper_s1/label_embeddings.py": "828c043723e7450b45d6c270f0ac0e8447d7fed4cb6e1fe3b916d51a3216d02e",
+      "scripts/build_label_embeddings_paper_s1.py": "fd23e9a23e031d82593ca67c5d7df23d5a5cbf6b313b807ff07cc2c2272a2681",
+      "src/vigoemotions_classifications/paper_s1/preprocessing.py": "de7033f5d3d80aa68148bd450b0202c7bcd6ffede7bf632e8b359c871873c2d1",
+      "src/vigoemotions_classifications/paper_s1/trainer.py": "82506acd7cffeeca13fed1523c20ad65d9c9e6e4f06ba9d1ab63e1623b96a1d1",
+      "src/vigoemotions_classifications/preprocessing.py": "e6b73d7bbf6c97d96faaab752fbef6c03a0fd4b6ae996ef4fb5da3fad59bcdf7",
+      "pyproject.toml": "411278ba95eccd1eac3b62acda60b220e7377d105e074786da005498ebe609af",
+      "uv.lock": "84fc9618ae45d450f5637bf628e9f842f885bd742ec00400a040dedebcb59f05",
+      "requirements-paper-s1.txt": "2a701f68061352cd05036d91498731914e96fb746c4dcacd9210c38cd7005bf6"
+    },
+    "git_commit": "a8d59057c7f94743445ccbb19df207f3b93c2682",
+    "git_status": "M docs/paper_s1/README.md\n M notebooks/02_preprocessing_paper_s1.ipynb\n M notebooks/03a_training_baseline_paper_s1.ipynb\nD  src/vigoemotions_classifications/__pycache__/__init__.cpython-311.pyc\nD  src/vigoemotions_classifications/__pycache__/__init__.cpython-313.pyc\nD  src/vigoemotions_classifications/__pycache__/evaluation.cpython-311.pyc\nD  src/vigoemotions_classifications/__pycache__/evaluation.cpython-313.pyc\nD  src/vigoemotions_classifications/__pycache__/label_embeddings.cpython-313.pyc\nD  src/vigoemotions_classifications/__pycache__/preprocessing.cpython-311.pyc\nD  src/vigoemotions_classifications/__pycache__/preprocessing.cpython-313.pyc\nD  src/vigoemotions_classifications/__pycache__/trainer.cpython-313.pyc\nD  src/vigoemotions_classifications/models/__pycache__/__init__.cpython-313.pyc\nD  src/vigoemotions_classifications/models/__pycache__/label_semantic.cpython-313.pyc\nD  src/vigoemotions_classifications/paper_s1/__pycache__/__init__.cpython-311.pyc\nD  src/vigoemotions_classifications/paper_s1/__pycache__/__init__.cpython-313.pyc\nD  src/vigoemotions_classifications/paper_s1/__pycache__/dataset.cpython-311.pyc\nD  src/vigoemotions_classifications/paper_s1/__pycache__/dataset.cpython-313.pyc\nD  src/vigoemotions_classifications/paper_s1/__pycache__/model.cpython-311.pyc\nD  src/vigoemotions_classifications/paper_s1/__pycache__/model.cpython-313.pyc\nD  src/vigoemotions_classifications/paper_s1/__pycache__/preprocessing.cpython-311.pyc\nD  src/vigoemotions_classifications/paper_s1/__pycache__/preprocessing.cpython-313.pyc\nD  src/vigoemotions_classifications/paper_s1/__pycache__/trainer.cpython-311.pyc\nD  src/vigoemotions_classifications/paper_s1/__pycache__/trainer.cpython-313.pyc\n?? .gitignore\n?? .python-version\n?? artifacts/label_embeddings/\n?? data/\n?? docs/e2_paper_s1/\n?? docs/paper_s1/baseline_comparison_20261211.md\n?? pyproject.toml\n?? scripts/build_label_embeddings_paper_s1.py\n?? src/vigoemotions_classifications/paper_s1/label_embeddings.py\n?? tests/test_label_embeddings_paper_s1.py\n?? uv.lock",
+    "packages": {
+      "torch": "2.6.0",
+      "transformers": "4.52.4",
+      "huggingface-hub": "0.32.4",
+      "numpy": "2.0.2",
+      "emoji": "2.14.1",
+      "pyvi": "0.1.1",
+      "sentencepiece": "0.2.0",
+      "scikit-learn": "1.6.1",
+      "sklearn-crfsuite": "0.5.0",
+      "python-crfsuite": "0.9.11"
+    }
+  },
+  "source_paths": {
+    "embeddings_path": "/kaggle/input/datasets/hgnyune/vigoemotions/descriptions_v1.pt",
+    "descriptions_path": "/tmp/E2_paper_s1_deterministic_workspace/source/data/label_descriptions.csv",
+    "sources_path": "/tmp/E2_paper_s1_deterministic_workspace/source/docs/e2_paper_s1/label_description_sources.md"
+  },
+  "run_paths": {
+    "embeddings_path": "label_embeddings.pt",
+    "descriptions_path": "label_descriptions.csv",
+    "sources_path": "label_description_sources.md"
+  },
+  "encoder_loading_info": {
+    "missing_keys": [
+      "pooler.dense.bias",
+      "pooler.dense.weight"
+    ],
+    "unexpected_keys": [
+      "lm_head.bias",
+      "lm_head.dense.bias",
+      "lm_head.dense.weight",
+      "lm_head.layer_norm.bias",
+      "lm_head.layer_norm.weight"
+    ],
+    "mismatched_keys": [],
+    "error_msgs": []
+  }
+}

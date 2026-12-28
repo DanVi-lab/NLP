@@ -1,0 +1,59 @@
+{
+  "artifact_sha256": "bd4a53a64909c06facce47f38cd20856981fe1c56d4c1b31192c371f4469ec83",
+  "metadata": {
+    "format_version": 1,
+    "experiment": "E3_paper_s1",
+    "correlation_version": "pearson_train_v1",
+    "computed_on": "train",
+    "method": "pearson_centered_float64",
+    "normalization": "signed_row_l1_zero_diagonal",
+    "constant_policy": "zero_rows_and_columns",
+    "num_samples": 16531,
+    "num_labels": 28,
+    "constant_label_ids": [],
+    "zero_row_ids": [],
+    "reference_revision": "09b082d829920d08ab3c24535fbc730a5f377a14",
+    "created_at_utc": "2026-12-19T12:17:55.919867+00:00",
+    "numpy_version": "2.0.2",
+    "torch_version": "2.6.0+cu124",
+    "train_sha256": "625ba0df4e5813403053466411104fcee16a4d201cde3790c479aba6909286d4",
+    "mapping_sha256": "37e5583576b4d9c601d3e1099b7eab3b343597e0a4f95b9913e14c5abe053793",
+    "manifest_sha256": "35ad0c3a89e43fb867593cfc18fe4d5f576876a4508906ca7625d610cb8d7215",
+    "sources_sha256": "6fc28d3d8f4f473f85434a6c8d6b8c51fe0a8cd6733a05706ba725b223cb7c13",
+    "pearson_sha256": "556e666d52bd859a851fe5b2aa4e51edeeaf95d8cb9fcd337df12ccf5a5c8e22",
+    "normalized_sha256": "11c0dbc78f2b2119e1f7ac2536e5d7f9a4d3a65e005e968da0b7ef0bf36fef41",
+    "code_sha256": {
+      "src/vigoemotions_classifications/paper_s1/correlation.py": "3e447b3767efeba56ad0fb27aff5c954a9e922417d7fa9370c7da68f2983e6d7",
+      "scripts/build_label_correlation_paper_s1.py": "7f70a0d7f023f2902774269c9b9bbb1b7bed6e5e58e705f5d275ff7c06b3e183"
+    }
+  },
+  "graph": {
+    "correlation_head": "gated_logits",
+    "correlation_graph": "shuffled_positive",
+    "correlation_graph_version": "pearson_graph_v2",
+    "correlation_top_k": null,
+    "correlation_graph_seed": 42,
+    "correlation_gate_init": 0.1,
+    "graph_sha256": "19bb7303044af09e4c8f25dce2befc77bcfe4e302bf95b83841593787366e37c",
+    "shape": [
+      28,
+      28
+    ],
+    "orientation": "row_receiver_column_sender",
+    "directed_edges": 156,
+    "zero_row_ids": [
+      27
+    ]
+  },
+  "alpha": 1.0,
+  "alpha_float32": 1.0,
+  "source_paths": {
+    "correlation_path": "/tmp/E3_v2_paper_s1_workspace/head_20261219_121641_246890/shared/pearson_train_v1.pt",
+    "correlation_sources_path": "/tmp/E3_v2_paper_s1_workspace/head_20261219_121641_246890/source/docs/e3_paper_s1/sources.md"
+  },
+  "run_paths": {
+    "correlation_path": "label_correlation.pt",
+    "correlation_sources_path": "correlation_sources.md"
+  },
+  "specification_sha256": "f6b0019fed4817daa9c4171c97979491c75cdaf834456040e0a2f544bfb38b44"
+}

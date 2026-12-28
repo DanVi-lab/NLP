@@ -1,0 +1,121 @@
+{
+  "format_version": 1,
+  "repository_url": "https://github.com/hnguyen-beo/ViGoEmotions-Classification.git",
+  "repository_commit": "dcda9623b7d8ff0a099136c9b134005ecb0c23b4",
+  "files": {
+    "best_model.pt": {
+      "sha256": "856be018065fecf2dac22e843620ecce118f415821d616ad463663dc2b37bcd0",
+      "bytes": 395155468
+    },
+    "code_sha256.json": {
+      "sha256": "5c9c306a7269aa4d2294d838735e7deeb025f5da34f8dcbc4dc0a5aa2a30e23a",
+      "bytes": 3621
+    },
+    "config.json": {
+      "sha256": "05269c89c315ae9f30a2c88eb682de2185fb0016b4bf1fb38391d564f4637262",
+      "bytes": 1677
+    },
+    "correlation_provenance.json": {
+      "sha256": "37f1f074291c7d7e708e3ae0b7b796856eefcdf7ec4c4f269243f8e95af0dc21",
+      "bytes": 2529
+    },
+    "data_manifest.json": {
+      "sha256": "35ad0c3a89e43fb867593cfc18fe4d5f576876a4508906ca7625d610cb8d7215",
+      "bytes": 3895
+    },
+    "embedding_provenance.json": {
+      "sha256": "d45258a2f655396ea9c557eb58f0d09524f1655698165ee8dcc03dbde535b8a9",
+      "bytes": 7262
+    },
+    "environment.json": {
+      "sha256": "18a0f6659c37c4882b36bec3aeffee05e64d5ccac58cea98abd5a4d75aeaf977",
+      "bytes": 340
+    },
+    "environment.txt": {
+      "sha256": "c0253d08801026a8bd819a98f85b0bafb6c40c4de7254924a6364002b9412a1a",
+      "bytes": 1935
+    },
+    "git_commit.txt": {
+      "sha256": "0edc36cef6305a4a8387d58a31024c45a89c1881d69bfa78a6619bb9eb87d2e1",
+      "bytes": 41
+    },
+    "git_status.txt": {
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0
+    },
+    "history.json": {
+      "sha256": "15b81162247bddebdeb5838d7e202c41fc7def0e6e5359116307b02095ba4295",
+      "bytes": 6494
+    },
+    "label_correlation.pt": {
+      "sha256": "d53fe0927942218bcb9c5a3f1fb8ae2d97d748f0e90a54e9d6feb0593cc04c31",
+      "bytes": 12952
+    },
+    "label_embeddings.pt": {
+      "sha256": "5e33f917a1f131e8c1b7de24e3d18b32705c91cafa4ac77faedfe8e9c258fbb8",
+      "bytes": 104604
+    },
+    "label_mapping.json": {
+      "sha256": "37e5583576b4d9c601d3e1099b7eab3b343597e0a4f95b9913e14c5abe053793",
+      "bytes": 494
+    },
+    "model_summary.json": {
+      "sha256": "4d928cf3eab9aa5695a18c22ce49e92307f06e7b108051f8217ed64526eaf720",
+      "bytes": 125
+    },
+    "per_label_validation_metrics.json": {
+      "sha256": "083d23aafb90cc976f488530bc0687f64ac8cf4b2c85c6cb55a00b61ef29cc99",
+      "bytes": 4244
+    },
+    "pos_weight.json": {
+      "sha256": "361748fbcdda821840a912c44ead54090af0145c2667c80665a1d4174d652b49",
+      "bytes": 706
+    },
+    "runtime.json": {
+      "sha256": "6588f738e74e913f45713440d3d3b42a69001b20dae76e7ac9f083898de90c84",
+      "bytes": 128
+    },
+    "source_config.json": {
+      "sha256": "797f47e6d976e412b8a1d304e1d728f022d78f73350e62bf6ac333a5d582c9ed",
+      "bytes": 1307
+    },
+    "thresholds.json": {
+      "sha256": "3c47567852ddb78c18758c3e17f46edf065afee5a65506e9338501e393b68d37",
+      "bytes": 80
+    },
+    "validation_metrics.json": {
+      "sha256": "22a2eb566b4c7bb870f8e0ae17e72bf5d9569163dda0cd20b12c9e8adea24550",
+      "bytes": 444
+    },
+    "validation_predictions.jsonl": {
+      "sha256": "703916f2e5788cfc723aea1ee17280973ab8e020e37b7b57d6c980b60b99f1c1",
+      "bytes": 1765352
+    }
+  },
+  "repository_files": {
+    ".python-version": {
+      "path": ".python-version",
+      "sha256": "49a506dd32096b010d75205acf3430c9ae6c40351888129499e5a5e487126c93"
+    },
+    "correlation_sources.md": {
+      "path": "docs/e3_paper_s1/sources.md",
+      "sha256": "6fc28d3d8f4f473f85434a6c8d6b8c51fe0a8cd6733a05706ba725b223cb7c13"
+    },
+    "label_description_sources.md": {
+      "path": "docs/e2_paper_s1/label_description_sources.md",
+      "sha256": "72bd0cc22acbc9d71b12116e11e10507790bba47ba092115ec5e5ffad954202d"
+    },
+    "label_descriptions.csv": {
+      "path": "data/label_descriptions.csv",
+      "sha256": "464110ecc5880dd17ff9858e5b0148e2e3604a686832260ef2578bb6ae1e8757"
+    },
+    "pyproject.toml": {
+      "path": "pyproject.toml",
+      "sha256": "411278ba95eccd1eac3b62acda60b220e7377d105e074786da005498ebe609af"
+    },
+    "uv.lock": {
+      "path": "uv.lock",
+      "sha256": "84fc9618ae45d450f5637bf628e9f842f885bd742ec00400a040dedebcb59f05"
+    }
+  }
+}

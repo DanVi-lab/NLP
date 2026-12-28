@@ -1,0 +1,28 @@
+{
+  "stage": "graph",
+  "seeds": [
+    42
+  ],
+  "head_graph": "positive_topk",
+  "top_k": 3,
+  "residual_alpha": 0.1,
+  "gated_alpha": 1.0,
+  "config_sha256": "2ddb9ae0e5ae0ab5d65d7ab3f6912c428e5d97186fadce85aedad26fd6579ac1",
+  "embeddings_sha256": "5e33f917a1f131e8c1b7de24e3d18b32705c91cafa4ac77faedfe8e9c258fbb8",
+  "correlation_sha256": "d53fe0927942218bcb9c5a3f1fb8ae2d97d748f0e90a54e9d6feb0593cc04c31",
+  "data_manifest_sha256": "35ad0c3a89e43fb867593cfc18fe4d5f576876a4508906ca7625d610cb8d7215",
+  "variants": [
+    "baseline",
+    "signed_residual",
+    "positive_residual",
+    "topk_residual"
+  ],
+  "threshold": 0.5,
+  "reproducibility": {
+    "deterministic_algorithms": true,
+    "deterministic_warn_only": false,
+    "cudnn_deterministic": true,
+    "cudnn_benchmark": false,
+    "cublas_workspace_config": ":4096:8"
+  }
+}

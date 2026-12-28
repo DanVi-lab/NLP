@@ -1,0 +1,7 @@
+# Code và tài liệu luôn dùng LF, vì script kiểm tra SHA-256 của source.
+* text=auto eol=lf
+*.pt binary
+*.png binary
+
+# Giữ nguyên từng byte của kết quả đã lưu để các manifest SHA-256 còn khớp.
+artifacts/** -text linguist-vendored

@@ -1,0 +1,161 @@
+{
+  "purpose": "SHAP for E1/E2/E3 Gated positive and reports for all seven evaluated configurations",
+  "primary_runs": {
+    "e1": {
+      "path": "experiments/E1_paper_s1/seed_42_20261219_182738_413914",
+      "checkpoint_sha256": "f70478cbb0f4a1c29781bab6b6d47852906fcc3035ad99584c0f9b6a8e97f08a"
+    },
+    "e2": {
+      "path": "experiments/E2_paper_s1/seed_42_20261218_105724_787091",
+      "checkpoint_sha256": "21c316da31e186e93ca1f1be81bdab174c45919d2dd4f34732dfe3cb09c8cc1e"
+    },
+    "e3_gated_positive": {
+      "path": "experiments/E3_v2_paper_s1/head_20261219_121641_246890/runs/gated_seed_42",
+      "checkpoint_sha256": "e493c21862ed5ef7963f063f6a969d4fb5f7cb1ba8592564eea7efe0b8b36be4"
+    }
+  },
+  "report_only_runs": [
+    "experiments/E3_v2_paper_s1/graph_20261218_110411_891464/runs/baseline_seed_42",
+    "experiments/E3_v2_paper_s1/graph_20261218_110411_891464/runs/positive_residual_seed_42",
+    "experiments/E3_v2_paper_s1/graph_20261218_110411_891464/runs/signed_residual_seed_42",
+    "experiments/E3_v2_paper_s1/graph_20261218_110411_891464/runs/topk_residual_seed_42",
+    "experiments/E3_v2_paper_s1/head_20261219_121641_246890/runs/baseline_seed_42",
+    "experiments/E3_v2_paper_s1/head_20261219_121641_246890/runs/gated_shuffled_seed_42",
+    "experiments/E3_v2_paper_s1/head_20261219_121641_246890/runs/graph_residual_seed_42"
+  ],
+  "test_results": "kaggle_outputs/notebook5f16529dd0/test_results/seed_42_20261220_092344_958440",
+  "original_artifact_bytes": 4348842618,
+  "removed_bytes": 3135192661,
+  "removed_files": [
+    {
+      "path": "experiments/E1_paper_s1/notebook53a4d8b29a.log",
+      "bytes": 58777,
+      "sha256": "ebd0b898295fef64b777643abde0d837711166fa1923e926e579c857c3a350f7",
+      "reason": "execution_log_or_notebook_output"
+    },
+    {
+      "path": "experiments/E2_paper_s1/seed_42_20261218_105724_787091/__results___files/__results___11_2.png",
+      "bytes": 58881,
+      "sha256": "7217d0a82903db272ad6534f5887aaede6eb1974c4f03ac7ac695516b42b55f6",
+      "reason": "execution_log_or_notebook_output"
+    },
+    {
+      "path": "experiments/E3_v2_paper_s1/baseline_seed_42_20261218_110411_891464.zip",
+      "bytes": 368744756,
+      "sha256": "5dd590b4299ed8aab8129cb2b9b6086ce7117ae338f7e4f1f9f83461ba05634f",
+      "reason": "baseline_archive"
+    },
+    {
+      "path": "experiments/E3_v2_paper_s1/graph_20261218_110411_891464/__results___files/__results___13_3.png",
+      "bytes": 20293,
+      "sha256": "87d39f67f8cbcdd2b2062d209f247e4e421959ea33bf5040db078301dc195b7b",
+      "reason": "execution_log_or_notebook_output"
+    },
+    {
+      "path": "experiments/E3_v2_paper_s1/graph_20261218_110411_891464/logs/build_correlation.log",
+      "bytes": 7666,
+      "sha256": "607267e4f4366c8156ffc0a8295fe7f3c53230d819fddcde61c7a876aec5716f",
+      "reason": "execution_log_or_notebook_output"
+    },
+    {
+      "path": "experiments/E3_v2_paper_s1/graph_20261218_110411_891464/logs/train_baseline_seed_42.log",
+      "bytes": 2376,
+      "sha256": "93d18cd5bbe81b6185cd43cbc44b16019e6cfc077453ef2dfa726715eae7515a",
+      "reason": "execution_log_or_notebook_output"
+    },
+    {
+      "path": "experiments/E3_v2_paper_s1/graph_20261218_110411_891464/logs/train_positive_residual_seed_42.log",
+      "bytes": 2402,
+      "sha256": "d13238d9512120efab24e9a2054dfecdd39f91de7beda21e1500f52055d7be77",
+      "reason": "execution_log_or_notebook_output"
+    },
+    {
+      "path": "experiments/E3_v2_paper_s1/graph_20261218_110411_891464/logs/train_signed_residual_seed_42.log",
+      "bytes": 2398,
+      "sha256": "2b8bb2909e78261d0823a599aadd9e6c41165e10ec690ac6a49cc5d3d41d5b04",
+      "reason": "execution_log_or_notebook_output"
+    },
+    {
+      "path": "experiments/E3_v2_paper_s1/graph_20261218_110411_891464/logs/train_topk_residual_seed_42.log",
+      "bytes": 2393,
+      "sha256": "118f995d2d0185e485a6a32d6d12104932dee909fa1837e9ebeeb9996217d390",
+      "reason": "execution_log_or_notebook_output"
+    },
+    {
+      "path": "experiments/E3_v2_paper_s1/graph_20261218_110411_891464/runs/baseline_seed_42/best_model.pt",
+      "bytes": 395155468,
+      "sha256": "9d1bcf816ac15c5853932df5565b70770f70a284343229dc596c03a47aa8c826",
+      "reason": "auxiliary_checkpoint"
+    },
+    {
+      "path": "experiments/E3_v2_paper_s1/graph_20261218_110411_891464/runs/positive_residual_seed_42/best_model.pt",
+      "bytes": 395158925,
+      "sha256": "905859ce944a95b5a94e701bac83cfa1bc7e87b2efc4ee989ec6848f65fa429e",
+      "reason": "auxiliary_checkpoint"
+    },
+    {
+      "path": "experiments/E3_v2_paper_s1/graph_20261218_110411_891464/runs/signed_residual_seed_42/best_model.pt",
+      "bytes": 395155468,
+      "sha256": "856be018065fecf2dac22e843620ecce118f415821d616ad463663dc2b37bcd0",
+      "reason": "auxiliary_checkpoint"
+    },
+    {
+      "path": "experiments/E3_v2_paper_s1/graph_20261218_110411_891464/runs/topk_residual_seed_42/best_model.pt",
+      "bytes": 395158925,
+      "sha256": "b54ddca939554eee6cc6967d56094fd7824218d82fab6c533fccf94fa16e9b28",
+      "reason": "auxiliary_checkpoint"
+    },
+    {
+      "path": "experiments/E3_v2_paper_s1/head_20261219_121641_246890/logs/build_correlation.log",
+      "bytes": 7661,
+      "sha256": "c4a4b391023ee6ae94f328bb19471e0b91eb059cdfd9dbdf1fa66a47b2f26ce3",
+      "reason": "execution_log_or_notebook_output"
+    },
+    {
+      "path": "experiments/E3_v2_paper_s1/head_20261219_121641_246890/logs/train_gated_seed_42.log",
+      "bytes": 2361,
+      "sha256": "297f3b15cd6ccc62e761d8d89b8acc9f26f0884f6067a79a9cf002316ffd1334",
+      "reason": "execution_log_or_notebook_output"
+    },
+    {
+      "path": "experiments/E3_v2_paper_s1/head_20261219_121641_246890/logs/train_gated_shuffled_seed_42.log",
+      "bytes": 2387,
+      "sha256": "a7edd63961a7527154f5b7543a1bb415060ba8aff6a8ba2114cfdd9118a4f8ff",
+      "reason": "execution_log_or_notebook_output"
+    },
+    {
+      "path": "experiments/E3_v2_paper_s1/head_20261219_121641_246890/logs/train_graph_residual_seed_42.log",
+      "bytes": 2387,
+      "sha256": "48afc4511332e3d4c9c927d71741d35df8d7cbedbb8eeeeda4115df9e2a75343",
+      "reason": "execution_log_or_notebook_output"
+    },
+    {
+      "path": "experiments/E3_v2_paper_s1/head_20261219_121641_246890/runs/baseline_seed_42/best_model.pt",
+      "bytes": 395155468,
+      "sha256": "9d1bcf816ac15c5853932df5565b70770f70a284343229dc596c03a47aa8c826",
+      "reason": "auxiliary_checkpoint"
+    },
+    {
+      "path": "experiments/E3_v2_paper_s1/head_20261219_121641_246890/runs/gated_shuffled_seed_42/best_model.pt",
+      "bytes": 395249104,
+      "sha256": "787f75f5c1e4f5e5dbaf84677e20b56a35b1d0999328eb428e4a8b4edb0b626f",
+      "reason": "auxiliary_checkpoint"
+    },
+    {
+      "path": "experiments/E3_v2_paper_s1/head_20261219_121641_246890/runs/graph_residual_seed_42/best_model.pt",
+      "bytes": 395158925,
+      "sha256": "905859ce944a95b5a94e701bac83cfa1bc7e87b2efc4ee989ec6848f65fa429e",
+      "reason": "auxiliary_checkpoint"
+    },
+    {
+      "path": "kaggle_outputs/notebook5f16529dd0/notebook5f16529dd0.log",
+      "bytes": 85640,
+      "sha256": "aa7d44dccac8b770cb012830959d9a59dcaeadcaa122514007f23b438df54cb5",
+      "reason": "execution_log_or_notebook_output"
+    }
+  ],
+  "original_metadata_preserved": true,
+  "auxiliary_export_manifests": "Historical records only; referenced best_model.pt files have been removed. These runs cannot be restored without the checkpoints.",
+  "processed_data_included": false,
+  "git_lfs_configured_by_cleanup": false
+}

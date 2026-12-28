@@ -1,0 +1,6 @@
+{
+  "source_run": "/kaggle/input/datasets/danvi12/seed-42/baseline_seed_42",
+  "source_export_manifest_sha256": "1527408bcc6c598eb3d4b8aebf42a466f4995a4df54359f02faa0a18440f6f2b",
+  "checkpoint_sha256": "9d1bcf816ac15c5853932df5565b70770f70a284343229dc596c03a47aa8c826",
+  "seed": 42
+}
